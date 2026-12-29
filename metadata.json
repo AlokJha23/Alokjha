@@ -1,0 +1,6 @@
+{
+  "name": "Alok",
+  "description": "Alok is a liquid-glass music player with full-length playback, live synced lyrics, open catalog search, live radio, 10-band equalizer, smart playlists, listening stats, and visualizer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
